@@ -12,7 +12,7 @@ public class Clock {
 			System.out.println("Pomeriggio");
 		}else if(currentTime >= 18 && currentTime<= 22) {
 			System.out.println("Sera");
-		}else if((currentTime == 23 ) || (currentTime <= 5)) {
+		}else if((currentTime == 23 ) || (currentTime >= 0 && currentTime <= 5)) {
 			System.out.println("Notte");
 		}else {
 			System.out.println("Orario Inesistente");
